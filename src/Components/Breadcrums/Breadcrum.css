@@ -1,0 +1,76 @@
+.breadcrum {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #5c5c5c;
+    margin: 60px 170px;
+    margin-left: 100px;
+    text-transform: capitalize;
+}
+
+.breadcrum img {
+    width: 8px;     /* 👈 makes arrow smaller */
+    height: auto;
+    margin: 0 5px;
+    vertical-align: middle;
+}
+
+
+/* ---------- Responsive for 1024px (Tablet/Laptop) ---------- */
+@media (max-width: 1024px) {
+    .breadcrum {
+    margin-left: 45px;
+}
+}
+
+/* ---------- Responsive for 768px (Tablet) ---------- */
+@media (max-width: 768px) {
+  .breadcrum {
+    font-size: 14px;           /* slightly smaller text */
+    gap: 6px;                  /* reduce spacing */
+    margin: 40px 60px;         /* less horizontal margin */
+    margin-left: 60px;
+  }
+
+  .breadcrum img {
+    width: 7px;                /* slightly smaller arrow */
+    margin: 0 4px;
+  }
+}
+
+
+/* ---------- Responsive for 425px (Mobile) ---------- */
+@media (max-width: 425px) {
+  .breadcrum {
+    margin: 30px 20px;
+    margin-top: 80px;
+    font-size: 13px;
+    gap: 5px;
+    justify-content: center; /* center breadcrumb items */
+    text-align: center;
+  }
+
+  .breadcrum img {
+    width: 6px;  /* smaller arrow */
+    margin: 0 3px;
+  }
+}
+
+
+/* ---------- Responsive for 375px (Mobile) ---------- */
+@media (max-width: 375px) {
+  .breadcrum {
+    flex-wrap: wrap;           /* allows text to wrap nicely */
+    font-size: 13px;           /* smaller text for small screens */
+    gap: 5px;                  /* reduces space between items */
+    justify-content: center;   /* centers breadcrumb */
+    text-align: center;        /* aligns text nicely */
+  }
+
+  .breadcrum img {
+    width: 6px;                /* smaller arrow icon */
+    margin: 0 3px;
+  }
+}

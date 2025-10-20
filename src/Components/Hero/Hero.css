@@ -1,0 +1,285 @@
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    /* background-color: #f9ebfa ; */
+    display: flex;
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    gap: 20px;
+    line-height: 1.1;
+}
+
+.hero-left h2{
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 90px;
+    font-weight: 700;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} 
+
+.hero-hand-icon img {
+    width: 9%;
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+}
+.hero-latest-btn img {
+    width: 25px;
+    height: auto;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-right img {
+    width: 80%;
+    height: auto;
+    margin-right: 50px;
+}
+
+/* 💻 Tablet (≤1024px) Responsive */
+@media (max-width: 1024px) {
+  .hero {
+    height: 80vh;
+    padding: 0 40px;
+  }
+
+  .hero-left {
+    padding-left: 50px;
+    gap: 16px;
+  }
+
+  .hero-left h2 {
+    font-size: 22px;
+  }
+
+  .hero-left p {
+    font-size: 60px; /* smaller text but still bold */
+  }
+
+  .hero-hand-icon {
+    gap: 14px;
+  }
+
+  .hero-hand-icon img {
+    width: 10%; /* slightly larger since text shrinks */
+  }
+
+  .hero-latest-btn {
+    width: 250px;
+    height: 58px;
+    font-size: 18px;
+    margin-top: 25px;
+  }
+
+  .hero-right img {
+    width: 85%;
+    margin-right: 30px;
+  }
+}
+
+
+/* 📱 Tablet Portrait (≤768px) Responsive */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 40px 40px;
+    gap: 20px;
+  }
+
+  .hero-left {
+    padding-left: 0;
+    gap: 14px;
+  }
+
+  .hero-left h2 {
+    font-size: 20px;
+  }
+
+  .hero-left p {
+    font-size: 46px;
+    line-height: 1.05;
+  }
+
+  .hero-hand-icon {
+    gap: 10px;
+  }
+
+  .hero-hand-icon img {
+    width: 11%;
+  }
+
+  .hero-latest-btn {
+    width: 220px;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 18px;
+  }
+
+  .hero-right img {
+    width: 85%;
+    margin-right: 0;
+  }
+}
+
+
+/* 📱 Large Mobile (≤425px) Responsive */
+@media (max-width: 425px) {
+  .hero {
+    flex-direction: column; /* text on top, image below */
+    height: auto;
+    padding: 40px 15px;
+    padding-top: 90px;
+    text-align: center;
+  }
+
+  .hero-left {
+    padding: 0;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hero-left h2 {
+    font-size: 18px;
+  }
+
+  .hero-left p {
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .hero-hand-icon {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-hand-icon img {
+    width: 14%;
+  }
+
+  .hero-latest-btn {
+    width: 200px;
+    height: 45px;
+    font-size: 14px;
+    margin-top: 15px;
+  }
+
+  .hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-right img {
+    width: 75%;
+    height: auto;
+    margin: 0;
+  }
+}
+
+/* 📱 Medium Mobile (≤375px) */
+@media (max-width: 375px) {
+  .hero {
+    flex-direction: column;
+    padding: 35px 10px;
+    padding-top: 90px;
+    text-align: center;
+  }
+
+  .hero-left h2 {
+    font-size: 16px;
+  }
+
+  .hero-left p {
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  .hero-hand-icon img {
+    width: 16%;
+  }
+
+  .hero-latest-btn {
+    width: 180px;
+    height: 42px;
+    font-size: 13px;
+    margin-top: 12px;
+  }
+
+  .hero-right img {
+    width: 70%;
+    margin-top: 20px;
+  }
+}
+
+/* 📱 Small Mobile (≤320px) */
+@media (max-width: 320px) {
+  .hero {
+    flex-direction: column;
+    padding: 30px 8px;
+    padding-top: 90px;
+  }
+
+  .hero-left {
+    gap: 8px;
+  }
+
+  .hero-left h2 {
+    font-size: 14px;
+  }
+
+  .hero-left p {
+    font-size: 26px;
+    line-height: 1.05;
+  }
+
+  .hero-hand-icon img {
+    width: 18%;
+  }
+
+  .hero-latest-btn {
+    width: 160px;
+    height: 40px;
+    font-size: 12px;
+  }
+
+  .hero-right img {
+    width: 65%;
+    margin-top: 18px;
+  }
+}
+

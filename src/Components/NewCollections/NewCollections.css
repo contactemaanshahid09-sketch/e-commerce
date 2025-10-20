@@ -1,0 +1,281 @@
+
+ .new-collections {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 50px 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.new-collections h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.new-collections hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+    margin: 10px 0 40px;
+}
+
+.collections {
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;  /* ensures even layout if screen smaller */  
+}
+
+
+.collections .item {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+}
+
+.collections img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+
+/* 💻 Tablet Landscape / Small Laptop (≤1024px) */
+@media (max-width: 1024px) {
+  .new-collections {
+    padding: 40px 0;
+    gap: 8px;
+  }
+
+  .new-collections h1 {
+    font-size: 38px;
+    margin-top: 0;
+  }
+
+  .new-collections hr {
+    width: 160px;
+    height: 5px;
+  }
+
+  .collections {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* ✅ 3 items per row */
+    gap: 25px;
+    justify-items: center;
+    margin-top: 40px;
+    width: 90%;
+  }
+
+  .collections .item {
+    width: 220px;
+  }
+
+  .collections img {
+    width: 220px;
+    height: 260px;
+  }
+
+  .item-price-old {
+    color: #8c8c8c;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+
+}
+
+/* 📱 Tablet Portrait (≤768px) */
+@media (max-width: 768px) {
+  .new-collections {
+    padding: 30px 0;
+    gap: 6px;
+  }
+
+  .new-collections h1 {
+    font-size: 32px;
+    margin-top: 20px;
+  }
+
+  .new-collections hr {
+    width: 140px;
+    height: 4px;
+  }
+
+  .collections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+    gap: 20px;
+    justify-items: center;
+    margin-top: 35px;
+    width: 80%;
+  }
+
+  .collections .item {
+    width: 200px;
+  }
+
+  .collections img {
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+  }
+}
+
+
+/* 📱 Large Mobile (≤425px) */
+@media (max-width: 425px) {
+  .new-collections {
+    padding: 30px 0;
+    gap: 5px;
+    margin: 0 10px;
+  }
+
+  .new-collections h1 {
+    font-size: 28px;
+    margin-top: 15px;
+  }
+
+  .new-collections hr {
+    width: 120px;
+    height: 3px;
+    margin: 8px 0 25px;
+  }
+
+  .collections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* ✅ 2 per row for large phones */
+    gap: 16px;
+    justify-items: center;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .collections .item {
+    width: 160px;
+  }
+
+  .collections img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+  }
+}
+
+
+/* 📱 Mobile Medium (≤375px) */
+@media (max-width: 375px) {
+  .new-collections {
+    padding: 25px 0;
+    gap: 4px;
+    margin: 0 8px;
+  }
+
+  .new-collections h1 {
+    font-size: 24px;
+    margin-top: 10px;
+  }
+
+  .new-collections hr {
+    width: 100px;
+    height: 3px;
+    margin: 6px 0 20px;
+  }
+
+  .collections {
+    grid-template-columns: repeat(2, 1fr); /* still 2 per row */
+    gap: 12px;
+  }
+
+  .collections .item {
+    width: 140px;
+  }
+
+  .collections img {
+    width: 140px;
+    height: 180px;
+  }
+
+  .item-price-new {
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+}
+.item-price-old {
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+}
+  /* .collections .item .item-prices,
+  .collections .item .new-price,
+  .collections .item .old-price {
+    font-size: 12px !important; 
+  } */
+}
+
+
+/* 📱 Small Mobile (≤320px) */
+@media (max-width: 320px) {
+  .new-collections {
+    padding: 20px 0;
+    gap: 3px;
+    margin: 0 5px;
+  }
+
+  .new-collections h1 {
+    font-size: 20px;
+    margin-top: 8px;
+  }
+
+  .new-collections hr {
+    width: 80px;
+    height: 3px;
+    margin: 5px 0 18px;
+  }
+
+  .collections {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .collections .item {
+    width: 120px;
+  }
+
+  .collections img {
+    width: 120px;
+    height: 160px;
+  }
+
+    .item-price-new {
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+}
+.item-price-old {
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+}
+/* 
+  .collections .item .item-prices{
+    font-size: 8px !important;
+  }
+  .collections .item .new-price{
+    font-size: 8px !important;
+  } 
+  .collections .item .old-price {
+    font-size: 8px !important;
+  } */
+
+
+}

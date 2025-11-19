@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/e-commerce/static/css/main.bb808c2a.css",
+    "main.js": "/e-commerce/static/js/main.a87ed8ae.js",
+    "static/media/hero_image.png": "/e-commerce/static/media/hero_image.33f7900cfb9370c11cdc.png",
+    "static/media/exclusive_image.png": "/e-commerce/static/media/exclusive_image.76ac8e28b59a0a1bd111.png",
+    "static/media/hand_icon.png": "/e-commerce/static/media/hand_icon.6bab7bfa05cf1aabb9c6.png",
+    "static/media/logo.PNG": "/e-commerce/static/media/logo.4cca14f1f1b5b8135776.PNG",
+    "static/media/logo_big.PNG": "/e-commerce/static/media/logo_big.4cca14f1f1b5b8135776.PNG",
+    "static/media/cart_cross_icon.png": "/e-commerce/static/media/cart_cross_icon.9d393fa8509f09562d04.png",
+    "static/media/banner_kids.png": "/e-commerce/static/media/banner_kids.c158110829f18e7a31aa.png",
+    "static/media/banner_women.png": "/e-commerce/static/media/banner_women.15ea1410905f7c9ec077.png",
+    "static/media/star_icon.png": "/e-commerce/static/media/star_icon.99275723475838488358.png",
+    "static/media/banner_men.png": "/e-commerce/static/media/banner_men.e6f5c08958472d821c1e.png",
+    "static/media/dropdown_icon.png": "/e-commerce/static/media/dropdown_icon.d0b975e7a10aa913d579.png",
+    "static/media/pintester_icon.png": "/e-commerce/static/media/pintester_icon.e878bf90e41f88aac408.png",
+    "static/media/breadcrum_arrow.png": "/e-commerce/static/media/breadcrum_arrow.a854fb753d859c8ddfb9.png",
+    "static/media/whatsapp_icon.png": "/e-commerce/static/media/whatsapp_icon.2baf6c0e18525f94c76b.png",
+    "static/media/instagram_icon.png": "/e-commerce/static/media/instagram_icon.78ef2035853afa1d4ba0.png",
+    "static/media/star_dull_icon.png": "/e-commerce/static/media/star_dull_icon.a7cc32545cf61c293a88.png",
+    "static/media/arrow_icon.png": "/e-commerce/static/media/arrow_icon.e9b741c153da86a0afa1.png",
+    "index.html": "/e-commerce/index.html",
+    "main.bb808c2a.css.map": "/e-commerce/static/css/main.bb808c2a.css.map",
+    "main.a87ed8ae.js.map": "/e-commerce/static/js/main.a87ed8ae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb808c2a.css",
+    "static/js/main.a87ed8ae.js"
+  ]
+}

@@ -80,18 +80,56 @@ const ShopContextProvider = (props) => {
         }
     }
     
-    const getTotalCartAmount = () => {
-        let totalAmount = 0;
-        for(const item in cartItems)
-        {
-            if(cartItems[item]>0)
-            {
-                let itemInfo = all_product.find((product) => product.id===Number(item))
-                totalAmount += itemInfo.new_price * cartItems[item];
-            }
-        }
-        return totalAmount; 
+
+//     const getTotalCartAmount = () => {
+//   let totalAmount = 0;
+//   for (const item in cartItems) {
+//     if (cartItems[item] > 0) {
+//       const itemInfo = all_product.find(
+//         (product) => product._id === Number(item)
+//       );
+//       if (itemInfo) {
+//         totalAmount += itemInfo.new_price * cartItems[item];
+    //   } else {
+    //     console.warn(` Product with _id ${item} not found`);
+    //     continue; // skip missing product
+    //   }
+//     }
+//   }
+//   return totalAmount;
+// };
+ const getTotalCartAmount = () => {
+let totalAmount = 0;
+for (const itemId in cartItems) {
+  if (cartItems[itemId] > 0) {
+    let product = all_product.find(p => p._id === itemId || p.id === Number(itemId));
+    if (product) {
+      totalAmount += product.new_price * cartItems[itemId];
+    } else {
+      console.warn(`⚠️ Product with ID ${itemId} not found`);
     }
+  }
+}
+return totalAmount;
+};
+
+
+
+
+
+
+    // const getTotalCartAmount = () => {
+    //     let totalAmount = 0;
+    //     for(const item in cartItems)
+    //     {
+    //         if(cartItems[item]>0)
+    //         {
+    //             let itemInfo = all_product.find((product) => product.id===Number(item))
+    //             totalAmount += itemInfo.new_price * cartItems[item];
+    //         }
+    //     }
+    //     return totalAmount; 
+    // }
 
     const getTotalCartItems = () => {
         let totalItem = 0;

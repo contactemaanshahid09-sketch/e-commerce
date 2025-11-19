@@ -8,7 +8,7 @@ const LoginSignup = () => {
     password: "",
     email: "",
   });
-  const [errorMsg, setErrorMsg] = useState(""); // 🔹 to store backend error messages
+  const [errorMsg, setErrorMsg] = useState(""); // to store backend error messages
 
   const changeHandler = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -31,6 +31,7 @@ const LoginSignup = () => {
 
     if (responseData.success) {
       localStorage.setItem("auth-token", responseData.token);
+      localStorage.setItem("userEmail", formData.email); // ✅ added line
       window.location.replace("/");
     } else {
       setErrorMsg(responseData.error || "Invalid email or password.");
@@ -54,6 +55,7 @@ const LoginSignup = () => {
 
     if (responseData.success) {
       localStorage.setItem("auth-token", responseData.token);
+      localStorage.setItem("userEmail", formData.email); // ✅ added line
       window.location.replace("/");
     } else {
       setErrorMsg(responseData.error || "Something went wrong. Please try again.");

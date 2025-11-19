@@ -38,23 +38,23 @@ const Product = () => {
   const { all_product } = useContext(ShopContext);
   const { productId } = useParams();
 
-  // 👇 ye line yahan likho
+
   console.log("productId from URL:", productId);
 
 
   const [product, setProduct] = useState(null);
 
-  // ✅ useEffect always at top-level (no conditional use)
+
   useEffect(() => {
   if (all_product.length > 0 && productId) {
     const foundProduct = all_product.find(
       (e) => String(e.id) === String(productId)
     );
     if (foundProduct) {
-      console.log("✅ Found Product:", foundProduct);
+      console.log("Found Product:", foundProduct);
       setProduct(foundProduct);
     } else {
-      console.warn("⚠️ Product not found for ID:", productId);
+      console.warn("Product not found for ID:", productId);
       setProduct(null);
     }
   }

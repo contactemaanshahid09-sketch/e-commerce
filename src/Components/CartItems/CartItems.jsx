@@ -7,6 +7,64 @@ import remove_icon from "../Assets/cart_cross_icon.png";
 const CartItems = () => {
   const { getTotalCartAmount, all_product, cartItems, removeFromCart } = useContext(ShopContext);
 
+
+  const handlePlaceOrder = async () => {
+    const userEmail = localStorage.getItem("userEmail"); // store user email after login
+    const totalAmount = getTotalCartAmount();
+
+
+
+  const cartArray = Object.entries(cartItems)
+    .filter(([id, qty]) => qty > 0)
+    .map(([id, qty]) => {
+      const product = all_product.find((p) => p.id === Number(id));
+      return {
+        id: Number(id),
+        name: product?.name || "Unknown",
+        qty,
+        price: product?.new_price || 0,
+      };
+    });
+
+
+ if (!userEmail) {
+    alert("⚠️ Please log in before placing an order!");
+    return;
+  }
+
+
+     try {
+      const res = await fetch("http://localhost:4000/placeorder", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "auth-token": localStorage.getItem("auth-token"),
+        },
+        body: JSON.stringify({
+          email: userEmail,
+           cartItems: cartArray, // send formatted array
+          // cartItems: cartItems,
+          totalAmount,
+        }),
+      });
+
+       const data = await res.json();
+       console.log("Order data before sending:", { userEmail, cartItems, totalAmount });
+
+
+      if (data.success) {
+        alert("✅ Your order has been placed successfully!");
+        window.location.reload(); //refresh to clear cart
+      } else {
+        alert("❌ Failed to place order. Try again.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Server error while placing order.");
+    }
+  };
+
+
   return (
     <div className="cartitems">
       <div className="cartitems-format-main">
@@ -67,16 +125,28 @@ const CartItems = () => {
               <h4>${getTotalCartAmount()}</h4>
             </div>
           </div>
-          <button>PROCEED TO CHECKOUT</button>
+          
+          
+        <button
+          className="cartitems-checkout-btn"
+          onClick={handlePlaceOrder 
+            
+          }
+        >
+          Place Order (Cash on Delivery)
+        </button>
+
+
+
         </div>
 
-        <div className="cartitems-promocode">
+        {/* <div className="cartitems-promocode">
           <p>If you have a promo code, Enter it here</p>
           <div className="cartitems-promobox">
             <input type="text" placeholder="promo code" />
             <button>Submit</button>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );
